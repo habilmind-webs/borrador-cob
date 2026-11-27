@@ -70,3 +70,7 @@ initConsentScripts();
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && caja.classList.contains('abierto')) { set(false); btn.focus(); } });
 })();
 import './expertos.js';
+
+// Moneda por IP en /precios (mismo sistema que socioemociograma): EUR en ES/PT, USD en el resto.
+import { initMoneda } from './moneda.js';
+initMoneda();
